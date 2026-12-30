@@ -69,3 +69,4 @@ def move(degrees, dir):
     print("Movement finished.")
 
 move(100, 1)
+move(100,0)
